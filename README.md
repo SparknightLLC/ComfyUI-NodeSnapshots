@@ -1,6 +1,6 @@
 # ComfyUI-NodeSnapshots
 
-Version **0.1.2** · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+Version **0.3.0** · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
 
 https://github.com/user-attachments/assets/76b612bd-ea09-4bff-b314-f8e5c09d2dd0
 
